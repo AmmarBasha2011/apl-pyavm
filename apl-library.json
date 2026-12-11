@@ -1,0 +1,20 @@
+{
+  "name": "pyavm",
+  "package": "PyAVM",
+  "version": "1.0.0",
+  "title": "مكتبة pyavm للغة APL",
+  "description": "مكتبة pyavm للغة APL. كلمات عربية للغة APL تلف حزمة pyavm.",
+  "entry": "pyavm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "PyAVM"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyavm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyavm"
+}
